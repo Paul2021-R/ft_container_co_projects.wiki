@@ -34,7 +34,7 @@ int main()
 }
 ```
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/96bf65b5-6356-4e08-995f-c33ccfd345f3/Untitled.png)
+<img width="889" alt="image" src="https://user-images.githubusercontent.com/73181329/204449045-44c8074d-2f94-4588-937a-728238b76751.png">
 
 ---
 
@@ -57,7 +57,8 @@ int main()
 }
 ```
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a14e39a2-862f-4b9d-a27d-f83661d69f88/Untitled.png)
+<img width="637" alt="image" src="https://user-images.githubusercontent.com/73181329/204449084-f5e35c22-aa7c-411d-ad3b-41086cb9426e.png">
+
 
 음… 그냥 현재 Iterator의 주소값을 반환하는 연산자네… 구조체 포인터에서 내부에 있는 멤버에 접근할 때 사용하는 → 연산자랑 조금 다른 느낌이다.
 
@@ -106,7 +107,7 @@ int main()
 
 일단, void 를 전위, int 를 후위로 만들어 봤다. 예상했던 대로 작동이 된다.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4c4af097-7aa5-4ad2-bea0-9dcaf3fb2741/Untitled.png)
+<img width="132" alt="image" src="https://user-images.githubusercontent.com/73181329/204449141-5f56db30-2e36-4237-9e62-8dcccc280e49.png">
 
 이번엔 반대로 바꿔봤다.
 
@@ -148,13 +149,15 @@ int main()
 }
 ```
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/5814c035-d3c0-4235-848f-87478cbfd189/Untitled.png)
+<img width="121" alt="image" src="https://user-images.githubusercontent.com/73181329/204449179-d8c84cfb-a857-4152-aac9-5fe552dba77f.png">
+
 
 음.. 후위 연산을 했는데 내부적으로는 전위 연산이 호출되었다. 반대로 실행이 되었다. 결론적으로 void는 전위연산으로, int 는 후위연산으로 고정이 되어있나보다. 컴파일러 내부적으로.
 
 아 갑자기, 그렇다면 char 타입의 증감 연산은 int 대신 char 를 넣을까 ?  궁금쓰.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/46604d5a-c52a-4aa0-bdb7-07c40062ce5d/Untitled.png)
+<img width="898" alt="image" src="https://user-images.githubusercontent.com/73181329/204449219-a66631d5-b991-48ed-8076-5c092d123276.png">
+
 
 증감 연산에서 후위, 전위를 구분하는 거는 컴파일러 내부적으로 int를 넣냐, void를 넣냐로 구분한다는 것으로 결론을 내리기로 했다.
 
@@ -166,7 +169,8 @@ Iterator + Iterator 또는 Iterator - Iterator 는 알겠는데, Iterator + ***n
 
 일단 difference_type은 ***ptrdiff_t*** 타입이라고, c++ 자체적으로 정의되어있는 데이터 타입이다.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0361089e-3863-456a-be0c-7d28b81ab119/Untitled.png)
+<img width="905" alt="image" src="https://user-images.githubusercontent.com/73181329/204449260-5f56617b-0201-4c22-af42-2119fa0a45d9.png">
+
 
 이렇다고 한다. 결국 integer 타입인데, 포인터 끼리의 (-) 연산 결과라고 명시적으로 typedef를 해놓은 거다.
 
@@ -219,7 +223,8 @@ int main()
 }
 ```
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/58b06ae0-648c-49c6-92ba-d07196a45ece/Untitled.png)
+<img width="426" alt="image" src="https://user-images.githubusercontent.com/73181329/204449294-c43aad82-4d44-46b3-98cc-74a052d364b6.png">
+
 
 deep copy를 해주진 않는 모양. 그렇다면… deep copy 해주지 않음으로써 문제가 발생할 수 있는 상황을 만들어 봤다.
 
@@ -248,7 +253,8 @@ int main()
 
 살펴보니 pointer를 넣은 iterator를 반환하더라.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1a39865e-295a-43db-9de1-3f87d2dd2e7b/Untitled.png)
+<img width="923" alt="image" src="https://user-images.githubusercontent.com/73181329/204449339-132a6644-c5a5-4595-923f-810d5731f626.png">
+
 
 [[libstdc++: vector Source File](https://gcc.gnu.org/onlinedocs/gcc-4.6.3/libstdc++/api/a01115_source.html)](https://gcc.gnu.org/onlinedocs/gcc-4.6.3/libstdc++/api/a01115_source.html)
 
@@ -268,7 +274,8 @@ int main()
 }
 ```
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/568314f8-3e46-4587-8191-2f4c1859726b/Untitled.png)
+<img width="905" alt="image" src="https://user-images.githubusercontent.com/73181329/204449380-f5d155e4-d068-4054-82d8-045421aa97a8.png">
+
 
 pointer constructor는 private에 있다고 한다.
 
@@ -306,7 +313,8 @@ int main()
 
 이렇게 하면 자꾸 오류가 뜨는거에요. 무슨 오류냐면
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a4098724-cf34-4569-8992-b9ba110c0d65/Untitled.png)
+<img width="912" alt="image" src="https://user-images.githubusercontent.com/73181329/204449441-8937f72e-f5eb-473f-a81c-1c109339a192.png">
+
 
 int 타입에서 const int 타입으로 conversion이 안된다는…
 
