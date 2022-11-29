@@ -44,6 +44,8 @@ std::cout << ft::is_integral<float>::value << "\n";
 std::cout << ft::is_integral<int>::value << "\n";
 ```
 `out ->
+
 false
+
 true`
 
