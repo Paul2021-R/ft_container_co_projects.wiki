@@ -1,6 +1,8 @@
 ## random_access_iterator 필요조건
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/96bf65b5-6356-4e08-995f-c33ccfd345f3/Untitled.png)
+
+<img width="887" alt="image" src="https://user-images.githubusercontent.com/73181329/204448953-74081a5e-facc-4dec-abee-1dc6c4990f89.png">
+
 
 ### 1. 비교 연산자 ( ==, ≠ )
 
