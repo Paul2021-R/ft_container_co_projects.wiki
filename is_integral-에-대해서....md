@@ -40,8 +40,8 @@ template<> struct is_integral<bool> : public true_type {};
 
 ```c++
 std::cout << std::boolalpha;
-	std::cout << ft::is_integral<float>::value << "\n";
-	std::cout << ft::is_integral<int>::value << "\n";
+std::cout << ft::is_integral<float>::value << "\n";
+std::cout << ft::is_integral<int>::value << "\n";
 ```
 `out ->
 false
