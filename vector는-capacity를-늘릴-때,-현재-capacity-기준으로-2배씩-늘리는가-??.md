@@ -28,6 +28,7 @@ std::vector<int> a(10, 20);
 	}
 ```
 output-> 
+
 size: 10, capacity: 10
 
 size: 11, capacity: 20
