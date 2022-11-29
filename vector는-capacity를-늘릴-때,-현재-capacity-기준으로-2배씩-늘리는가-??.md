@@ -28,19 +28,20 @@ std::vector<int> a(10, 20);
 	}
 ```
 output-> 
-size: 10, capacity: 10
-size: 11, capacity: 20
-size: 21, capacity: 40
-===============================================
-size: 0, capacity: 0
-size: 1, capacity: 1
-size: 2, capacity: 2
-size: 3, capacity: 4
-size: 4, capacity: 4
-size: 5, capacity: 8
-size: 6, capacity: 8
-size: 7, capacity: 8
-size: 8, capacity: 8
-size: 9, capacity: 16
-size: 10, capacity: 16
-size: 11, capacity: 16
+size: 10, capacity: 10\n
+size: 11, capacity: 20\n
+size: 21, capacity: 40\n
+===============================================\n
+size: 0, capacity: 0\n
+size: 1, capacity: 1\n
+size: 2, capacity: 2\n
+size: 3, capacity: 4\n
+size: 4, capacity: 4\n
+size: 5, capacity: 8\n
+size: 6, capacity: 8\n
+size: 7, capacity: 8\n
+size: 8, capacity: 8\n
+size: 9, capacity: 16\n
+size: 10, capacity: 16\n
+size: 11, capacity: 16\n
+\n
