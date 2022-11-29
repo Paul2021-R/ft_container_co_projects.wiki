@@ -32,7 +32,7 @@ int main()
 }
 ```
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f552ea9f-0815-4197-b4f9-a04d12e8578b/Untitled.png)
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/96bf65b5-6356-4e08-995f-c33ccfd345f3/Untitled.png)
 
 ---
 
