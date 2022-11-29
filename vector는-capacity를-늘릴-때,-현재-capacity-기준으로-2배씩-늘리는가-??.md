@@ -1,5 +1,5 @@
 
-기존에 vector는 현재 할당된 capacity를 초과하여 push_back을 하면 capacity를 `2배씩` 늘린다는 건 알고 있었다. 근데 이 2배씩이, 2의 제곱수에 맞춰지는지 궁금했다.
+vector는 현재 할당된 capacity를 초과하여 push_back을 하면 capacity를 `2배씩` 늘린다는 건 알고 있었다. 근데 이 2배씩이, 2의 제곱수에 맞춰지는지 궁금했다.
 결과적으로 현재 capacity 기준으로 2배 씩 늘어난다.
 
 그러니까, 빈 vector를 만들고 난 뒤에 값을 넣으면 1 -> 2 -> 4 -> 8 -> 16 이렇게 capacity가 확장이 되는 반면에,
@@ -59,5 +59,3 @@ size: 9, capacity: 16
 size: 10, capacity: 16
 
 size: 11, capacity: 16
-
-\n
