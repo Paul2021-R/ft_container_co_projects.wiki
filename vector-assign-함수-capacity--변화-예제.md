@@ -37,3 +37,6 @@ std::cout << "====================\n";
 6
 
 ====================
+
+현재 capacity를 초과하는 assign 요청이 들어오면 capacity를 2배 늘리는 것이 아니라, 딱 그만큼만 더 할당 한다. ( push_back 함수의 capacity 증가와 혼동주의 ! ) 
+그리고 현재 capacity보다 작은 크기의 assign 요청이 들어오면 굳이 현재 capacity를 줄이지 않는다.
