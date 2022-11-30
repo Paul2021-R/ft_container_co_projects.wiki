@@ -1,10 +1,10 @@
 ```c++
 std::cout << typeid(std::allocator<int>).name() << "\n";
-	std::cout << typeid(std::allocator<char>).name() << "\n";
-	std::cout << typeid(std::allocator<float>).name() << "\n";
-	std::cout << typeid(std::allocator<double>).name() << "\n";
-	std::cout << typeid(std::allocator<std::vector<char> >).name() << "\n";
-	std::cout << typeid(std::allocator<std::map<std::string, int> >).name() << "\n";
+std::cout << typeid(std::allocator<char>).name() << "\n";
+std::cout << typeid(std::allocator<float>).name() << "\n";
+std::cout << typeid(std::allocator<double>).name() << "\n";
+std::cout << typeid(std::allocator<std::vector<char> >).name() << "\n";
+std::cout << typeid(std::allocator<std::map<std::string, int> >).name() << "\n";
 ```
 
 
